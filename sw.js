@@ -1,5 +1,5 @@
 // Bump VERSION whenever you upload a new index.html so phones pick up the update.
-const VERSION = "sd-v5";
+const VERSION = "sd-v6";
 const SHELL = ["./", "index.html", "firebase-config.js", "manifest.webmanifest", "icons/logo.svg", "icons/icon-192.png", "icons/icon-512.png"];
 const CDN = ["www.gstatic.com", "fonts.gstatic.com", "fonts.googleapis.com"];
 
@@ -26,4 +26,13 @@ self.addEventListener("fetch", e => {
       return res;
     })));
   }
+});
+
+self.addEventListener("notificationclick", e => {
+  e.notification.close();
+  e.waitUntil(self.clients.matchAll({ type: "window", includeUncontrolled: true }).then(cs => {
+    if (e.action === "restart" && cs[0]) cs[0].postMessage("restart");
+    if (e.action === "dismiss") return;
+    return cs.length ? cs[0].focus() : self.clients.openWindow("./");
+  }));
 });
