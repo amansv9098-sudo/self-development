@@ -1,4 +1,4 @@
-# SELF DEVELOPMENT: Setup Steps (Hinglish)
+# RESTART: Setup Steps (Hinglish)
 
 App me **Google / Email login**, **cloud sync** (same Gmail = same data, phone ya laptop kahin bhi) aur **red-black logo splash** add ho chuka hai. Bas ek baar Firebase setup karna hai (free plan kaafi hai).
 
@@ -59,7 +59,7 @@ Terminal me link milega, jaise `https://self-development-xxxx.web.app`. **Yehi t
 - **iPhone (Safari):** link kholo > Share button > **Add to Home Screen**.
 - **Laptop (Chrome/Edge):** address bar me install icon > **Install**.
 
-Ab home screen pe **SELF DEVELOPMENT** icon (red logo) aayega, kholte hi red-black opening animation chalegi.
+Ab home screen pe **RESTART** icon (red logo) aayega, kholte hi red-black opening animation chalegi.
 
 ## STEP 7: Sync test karo
 1. Phone pe link kholo > **Continue with Google** > apna Gmail chuno.
@@ -85,7 +85,7 @@ Jis device pe tumhara **purana asli data** hai, **pehle usi se login karo**. Wo 
 - Firebase free (Spark) plan personal use ke liye kaafi hai.
 
 ## Update kaise karein
-`index.html` badalne ke baad `sw.js` me `VERSION = "sd-v1"` ko `sd-v2` kar do, phir `firebase deploy --only hosting` chalao.
+`index.html` badalne ke baad `sw.js` me `VERSION = "sd-v2"` ko `sd-v2` kar do, phir `firebase deploy --only hosting` chalao.
 
 ## Dikkat aaye to
 | Problem | Solution |

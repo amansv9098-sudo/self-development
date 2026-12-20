@@ -1,6 +1,6 @@
 // Bump VERSION whenever you upload a new index.html so phones pick up the update.
-const VERSION = "sd-v1";
-const SHELL = ["./", "index.html", "firebase-config.js", "manifest.webmanifest", "icons/logo.png", "icons/icon-192.png", "icons/icon-512.png"];
+const VERSION = "sd-v5";
+const SHELL = ["./", "index.html", "firebase-config.js", "manifest.webmanifest", "icons/logo.svg", "icons/icon-192.png", "icons/icon-512.png"];
 const CDN = ["www.gstatic.com", "fonts.gstatic.com", "fonts.googleapis.com"];
 
 self.addEventListener("install", e => {
